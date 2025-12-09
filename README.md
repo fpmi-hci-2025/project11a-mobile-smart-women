@@ -1,1 +1,4 @@
-"# project11a-mobile-smart-women" 
+# OnLearn Mobile
+
+Мобильное приложение для образовательной платформы OnLearn.
+В разработке.
